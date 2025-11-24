@@ -8,7 +8,7 @@ import userRoutes from "./routes/userRoute.js"
 
 dotenv.config();
 const app = express();
-app.use(cors())
+app.use(cors({origin:"http://localhost:2000",credentials:true}))
 
 
 // ✅ Middleware to parse JSON
